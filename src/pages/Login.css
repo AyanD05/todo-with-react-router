@@ -1,0 +1,30 @@
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #dbeafe, #f8fafc);
+}
+
+.login-card {
+    width: min(420px, 90vw);
+    padding: 32px;
+    border: 1px solid black;
+    border-radius: 12px;
+    background: white;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.login-button {
+    margin-top: 16px;
+    padding: 10px 18px;
+    border: 1px solid black;
+    border-radius: 6px;
+    background: cornflowerblue;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background: rgb(141, 178, 248);
+}

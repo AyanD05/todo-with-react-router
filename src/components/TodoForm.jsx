@@ -1,12 +1,17 @@
 import React from 'react'
 import './Todo.css'
-function TodoForm({ onAddTask }) {
+import { useNavigate, useOutletContext } from 'react-router-dom'
+
+function TodoForm() {
+    const navigate = useNavigate()
+    const { setTasks } = useOutletContext()
     const addTask = (e) => {
         e.preventDefault()
         const taskInput = e.target.elements.task.value
         if (taskInput.trim()) {
-            onAddTask(taskInput)
+            setTasks((currentTasks) => [...currentTasks, taskInput])
             e.target.elements.task.value = ''
+            navigate('/')
         }
     }
     return (
